@@ -1,28 +1,36 @@
 [
   {
-  "appName": "Zero Store",
-  "updatedAt": "2026-11-26T18:12:31.246Z",
-  "categories": [
-    "hoodie"
-  ],
-  "products": [
-    {
-      "id": "zs_1795716358899",
-      "name": "FREEDOOM AGGLE FLEECE HOODIE FOR MEN AND BOYS",
-      "category": "hoodie",
-      "price": 670,
-      "meta": "",
-      "image": "https://i.ibb.co/mCrL4BH3/1.jpg",
-      "images": [
-        "https://i.ibb.co/mCrL4BH3/1.jpg",
-        "https://i.ibb.co/xKCdgGNC/3.jpg",
-        "https://i.ibb.co/gLbNjPLW/2.jpg"
-      ],
-      "youtubeUrl": "",
-      "youtubeId": "",
-      "youtubeEmbed": "",
-      "description": ""
-    }
-  ]
-}
+    "appName": "Zero Store",
+    "tagline": "Smart & Fast Shopping",
+    "categories": [
+      "hoodie"
+    ],
+    "heroSlides": [
+      {
+        "tag": "Featured",
+        "title": "New Collection",
+        "subtitle": "Free Delivery on all orders",
+        "image": "https://i.ibb.co/MkqyTn8N/3-1.jpg"
+      }
+    ],
+    "products": [
+      {
+        "id": "zs_1795716358899",
+        "name": "FREEDOOM AGGLE FLEECE HOODIE FOR MEN AND BOYS",
+        "category": "hoodie",
+        "price": 670,
+        "meta": "",
+        "image": "https://i.ibb.co/mCrL4BH3/1.jpg",
+        "images": [
+          "https://i.ibb.co/mCrL4BH3/1.jpg",
+          "https://i.ibb.co/xKCdgGNC/3.jpg",
+          "https://i.ibb.co/gLbNjPLW/2.jpg"
+        ],
+        "youtubeUrl": "",
+        "youtubeId": "",
+        "youtubeEmbed": "",
+        "description": ""
+      }
+    ]
+  }
 ]
