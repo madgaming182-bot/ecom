@@ -3,7 +3,8 @@
     "appName": "Zero Store",
     "tagline": "Smart & Fast Shopping",
     "categories": [
-      "hoodie"
+      "hoodie",
+      "Jackets"
     ],
     "heroSlides": [
       {
@@ -14,6 +15,21 @@
       }
     ],
     "products": [
+      {
+        "id": "prod_18521",
+        "name": "Denim Jackets Men",
+        "category": "Jackets",
+        "price": 650,
+        "meta": "Sizes: XS S M L XL XXL XXXL • Material: Denim",
+        "image": "https://i.postimg.cc/1tYsQ6kB/New-Template.jpg",
+        "images": [
+          "https://i.postimg.cc/1tYsQ6kB/New-Template.jpg"
+        ],
+        "youtubeUrl": "",
+        "youtubeId": "",
+        "youtubeEmbed": "",
+        "description": "Cotton Shorts Men | Denim Jeans Men | Formal Shirts Men | Formal Trousers Men | Grey Blazers | Leather Jackets Men | Men Active Shorts | Men Sweaters | Men Trunks | Printed Briefs Men | Printed Tshirts | Sleeveless Sweatshirts Men | Sport Jackets Men | Sport Tracksuits Men | Vests | Wool Jackets Men\nName: Cotton Shorts Men | Denim Jeans Men | Formal Shirts Men | Formal Trousers Men | Grey Blazers | Leather Jackets Men | Men Active Shorts | Men Sweaters | Men Trunks | Printed Briefs Men | Printed Tshirts | Sleeveless Sweatshirts Men | Sport Jackets Men | Sport Tracksuits Men | Vests | Wool Jackets Men\nFabric: Denim\nSleeve Length: Long Sleeves\nPattern: Dyed/ Washed\nNet Quantity (N): 1\nSizes:\nXS (Chest Size: 36 in, Length Size: 27 in) \nS (Chest Size: 38 in, Length Size: 28 in) \nM (Chest Size: 40 in, Length Size: 28.5 in) \nL (Chest Size: 42 in, Length Size: 29 in) \nXL (Chest Size: 44 in, Length Size: 29.5 in) \nXXL (Chest Size: 46 in, Length Size: 30 in) \nXXXL (Chest Size: 48 in, Length Size: 30.5 in) \n\nCountry of Origin: India"
+      },
       {
         "id": "zs_1795716358899",
         "name": "FREEDOOM AGGLE FLEECE HOODIE FOR MEN AND BOYS",
