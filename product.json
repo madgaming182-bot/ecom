@@ -4,7 +4,8 @@
     "tagline": "Smart & Fast Shopping",
     "categories": [
       "hoodie",
-      "Jackets"
+      "Jackets",
+      "game"
     ],
     "heroSlides": [
       {
@@ -15,6 +16,21 @@
       }
     ],
     "products": [
+      {
+        "id": "prod_24800",
+        "name": "jeeva",
+        "category": "game",
+        "price": 1,
+        "meta": "",
+        "image": "https://m.media-amazon.com/images/I/717Ic46dPXL.jpg",
+        "images": [
+          "https://m.media-amazon.com/images/I/717Ic46dPXL.jpg"
+        ],
+        "youtubeUrl": "",
+        "youtubeId": "",
+        "youtubeEmbed": "",
+        "description": ""
+      },
       {
         "id": "prod_47991",
         "name": "abi",
